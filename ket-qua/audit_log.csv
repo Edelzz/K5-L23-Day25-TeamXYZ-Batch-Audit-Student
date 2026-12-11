@@ -11,3 +11,10 @@ lo6,s01f43,p7,Cyclist,3,P2,N,OK,,lot,Y,pp_id=620 kiem bang so (khong mo CVAT) sa
 lo5,s01f40,p5,Car,2,P4,Y,E1,nang,box,N,pp_id=333 (3.3m; khong co script): camera cam01/cam05 xe Mercedes trang ben trai di cung chieu ego nhung yaw box=3.1361 rad (~180 deg) bi nguoc dau
 lo5,s02f33,p11,Car,2,P4,Y,OK,,box,N,"pp_id=186 (7.2m; co E2): LiDAR + cam01 khop xe nho lan nguoc chieu, day sat mat duong (z=-0.8726)"
 lo5,s05f19,p27,Cyclist,2,P4,Y,E6,nang,box,N,"pp_id=852 (11.7m; co E2): box ma tren via he/bui cay ben phai, LiDAR ben trong rong khong co diem Cyclist"
+lo3,s01f33,p23,Cyclist,2,P3,Y,E4,chinh,box,N,pp_id=802: chi la xe dap khong co nguoi ngoi tren; khong phai L-YAW
+lo3,s03f45,p3,Cyclist,2,P3,Y,E4,chinh,box,N,pp_id=957: khong phai Cyclist tren camera; khong phai L-YAW
+lo3,s03f45,p29,Cyclist,2,P3,Y,E6,nang,box,N,pp_id=418: box ma dat vao cai cay; gay bao nham co L-YAW
+lo4,s03f52,p13,Car,2,P3,Y,E6,nang,box,N,pp_id=499: box ma dat vao dai phan cach khong phai Car
+lo4,s03f52,p15,Car,2,P3,Y,E3,chinh,lot,Y,pp_id=31: dung la Car va box nho hon dam diem xe that (xac nhan L-SIZE)
+lo4,s02f06,p26,Car,2,P3,Y,E4,chinh,box,N,pp_id=255: khong phai Car tren camera/LiDAR
+lo4,s04f27,p10,Car,2,P3,Y,E3,chinh,lot,Y,pp_id=626: dung la Car (score=0.954) va box nho hon dam diem xe that (xac nhan L-SIZE tren frame thu 2)
