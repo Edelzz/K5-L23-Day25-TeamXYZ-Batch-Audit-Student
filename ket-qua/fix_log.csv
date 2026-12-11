@@ -1,0 +1,2 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo6,lot,all,dz,-0.44 m,P4 xac nhan ba Car lo lung tren job 37; ban thu theo chenh lech trung vi voi cac lo cung model,192,Car +0.518 m / Cyclist +0.555 m; E2 135/192,Car +0.078 m / Cyclist +0.115 m; E2 71/192,Cho P2: s01f56/p34 va s01f43/p7 tren ban thu

@@ -1,0 +1,5 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo6,s01f56,p5,Car,2,P4,Y,E2,nang,lot,N,P4 soi giup P1 tren job 37; pp_id=580; view ben va truoc thay day box lo lung
+lo6,s04f47,p14,Car,2,P4,Y,E2,nang,lot,N,P4 soi giup P1 tren job 37; pp_id=818; day tuyet doi 1.22 m va cao hon mat duong
+lo6,s03f57,p7,Car,2,P4,Y,E2,nang,lot,N,P4 soi giup P1 tren job 37; pp_id=784; view ben thay vach diem mat dat nam duoi day box
+lo6,s05f41,p22,Cyclist,2,P4,Y,E1,nang,class,N,P4 soi giup P1 tren job 37; pp_id=776; lech Car 154.5 do; camera thay xe xung quanh cung chieu; diem thua nen con nghi E6
