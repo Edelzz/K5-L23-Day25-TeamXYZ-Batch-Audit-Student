@@ -1,7 +1,7 @@
 # TEAM · Day 25
 
-- Mã nhóm:
-- Lớp:
+- Mã nhóm: XYZ
+- Lớp: L2-L3
 
 Mỗi người có một mã vai `P1` … `P5`; dùng đúng mã này trong mọi nhật ký. T4 có 3 vòng, sau mỗi vòng lô chuyển sang người kế tiếp, nên mỗi lô qua 3 người. `lo1` … `lo6` trong bảng là 6 lô; số lô trong ô là lô bạn phụ trách ở vòng đó.
 
@@ -11,7 +11,10 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| 2A202603278 | Nguyễn Văn Nhất | P1 | Lead, điều phối nhóm, chủ trì T2, tổng hợp báo cáo nhóm và phụ trách các mốc Git. |
+| 2A202603292 | Lê Minh Thắng | P2 | Môi trường Python, PointPillars, script kiểm định và số liệu trước/sau sửa. |
+| 2A202603313 | Nguyễn Hữu Lộc | P3 | Ngân sách soi box, nhật ký, báo cáo lỗi model và phiếu lỗi. |
+| 2A202603289 | Nguyễn Tiến Đạt | P4 | Điều phối CVAT, QC và tổng hợp quyết định. |
 
 ## Chia vòng
 
