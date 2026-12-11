@@ -1,25 +1,25 @@
 lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
-lo1,s01f29,p6,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s01f29,p14,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s01f29,p29,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s01f59,p7,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s04f15,p12,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s05f39,p10,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s05f39,p15,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s05f39,p19,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s05f39,p23,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s05f39,p41,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo2,s01f05,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f05,p18,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f05,p22,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f05,p24,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p29,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p34,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s02f22,p8,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s02f22,p10,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s02f22,p19,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s05f28,p10,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s05f28,p31,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
+lo1,s01f29,p6,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E6,nang,P1 soi xác nhận box thừa. pp_id=313.
+lo1,s01f29,p14,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E6,nang,P1 soi xác nhận box thừa. pp_id=335.
+lo1,s01f29,p29,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E6,nang,P1 soi xác nhận box thừa. pp_id=257.
+lo1,s01f59,p7,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E6,nang,P1 soi xác nhận box thừa. pp_id=495.
+lo1,s04f15,p12,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,OK,,P1 reports OK after review.
+lo1,s05f39,p10,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E6,nang,P1 reports extra box after review.
+lo1,s05f39,p15,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,OK,,P1 reports OK after review.
+lo1,s05f39,p19,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E6,nang,P1 reports extra box after review.
+lo1,s05f39,p23,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E2,nang,P1 xác nhận trực quan box bay cao. pp_id=676. Đáy cao hơn ground ước lượng 1.077 m.
+lo1,s05f39,p41,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E6,nang,P1 reports extra box after review.
+lo2,s01f05,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E6,nang,P1 reports extra box after review.
+lo2,s01f05,p18,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E6,nang,P1 reports extra box after review.
+lo2,s01f05,p22,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,P1 reports OK after review.
+lo2,s01f05,p24,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E6,nang,P1 reports extra box after review.
+lo2,s01f44,p29,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E6,nang,P1 reports extra box after review.
+lo2,s01f44,p34,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,P1 reports OK after review.
+lo2,s02f22,p8,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E6,nang,P1 confirms extra box p8 after review.
+lo2,s02f22,p10,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,P1 reports OK after review.
+lo2,s02f22,p19,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,P1 reports OK after review.
+lo2,s05f28,p10,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,P1 reports OK after review.
+lo2,s05f28,p31,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,P1 reports OK after review.
 lo3,s01f33,p2,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
 lo3,s01f33,p3,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
 lo3,s03f45,p4,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,

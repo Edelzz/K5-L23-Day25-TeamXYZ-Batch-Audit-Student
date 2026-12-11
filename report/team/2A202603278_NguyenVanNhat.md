@@ -9,9 +9,11 @@
 | T4 · Vòng 1 | Đọc báo cáo `lo1`, `lo2`, chuẩn bị đối chứng cho P2. | `lo1` có tín hiệu lệch tâm Cyclist. Phép thử dịch XY giảm lệch tâm điểm nhưng phát cờ ground mới, nên tôi giữ bản gốc để rút QC. `lo2` cần soi ba box đối chứng. [Báo cáo nhóm](group_report.md) |
 | T4 · Vòng 2 | Phụ trách `lo6`, đối chiếu quan sát P4 với bản thử và bàn giao kiểm chéo cho P2. | P4 soi ba Car lơ lửng trên ba frame. Bản dịch `dz = −0,44 m` loại cờ `L-Z`, giảm E2 từ 135 xuống 71. Hai box P2 kiểm bằng số đã ghi vào nhật ký sửa. [Nhật ký audit](../../ket-qua/audit_log.csv) · [Nhật ký sửa](../../ket-qua/fix_log.csv) |
 | T4 · Vòng 3 | Tiếp nhận kết quả `lo5` từ P4. | Mẫu P4 gồm một E1, một E6 và một OK. Lô giữ pre-label gốc nên không phát sinh lượt của P1 để xác minh sau sửa. |
-| T5–T6 | Tổng hợp bằng chứng T5 và chốt phiên bản để rút mẫu QC. | Bản sửa dùng cho `lo4`, `lo6`. Mẫu seed `XYZ` có 60 box, mỗi lô ít nhất 8. Kết quả QC trực quan còn chờ nhóm chấm. [Mẫu QC](../../ket-qua/qc.csv) |
+| T5–T6 | Tổng hợp bằng chứng T5, chốt phiên bản nhãn và đối chiếu 21 mẫu trên máy P1 với cuboid trên CVAT. | Mẫu seed `XYZ` có 60 box, mỗi lô ít nhất 8. Đã ghi đủ 21/21 kết quả P1 báo. [Mẫu QC](../../ket-qua/qc.csv) |
 
 **Cảnh báo cần đối chiếu:** Sau scale `lo4`, script báo `L-XY`. Phép scale giữ tọa độ tâm nhưng đổi tập điểm LiDAR nằm trong box. P4 xác minh hai Car và không thấy tâm lệch trên view. Ở `lo5`, P4 thấy Car `s01f40/p5` quay ngược khoảng 180° qua camera dù box không có cờ script. Tôi dùng ví dụ đó để nhắc nhóm đối chiếu hướng bằng camera khi có thể.
+
+**Phiếu đối chiếu khi soi QC:** 21 mẫu của P1 gồm 10 box `lo1` trên job 49 và 11 box `lo2` trên job 50. AI tổng hợp số đo cho toàn bộ mẫu để chọn view Side, Top hoặc camera. Sau khi nhận kết quả từ P1, nhật ký ghi `lo1` có 7 box thừa (`E6/nang`), 1 box bay cao (`E2/nang`) và 2 box OK. Box bay cao là Cyclist `s05f39/p23` (`pp_id=676`, cuboid `4737`), với độ lệch đáy ước lượng `+1,077 m`. `lo2` có 5 box thừa (`E6/nang`) và 6 box OK, gồm `s02f22/p8` do P1 xác nhận là box thừa.
 
 **Điều tôi còn phân vân:** Tại `lo1`, chênh lệch tâm điểm giảm sau khi dịch XY, nhưng trung vị đáy so với ground tăng từ `0,209` lên `0,314 m` do vùng lấy ground dịch theo footprint. Tôi giữ nhãn gốc và chờ kiểm trực quan. Phần tự đối chiếu sau phản biện còn chờ buổi phản biện.
 
