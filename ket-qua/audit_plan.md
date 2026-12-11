@@ -56,13 +56,13 @@ Ngưỡng là giá trị ban đầu. Nếu đổi sau khi chạy script thì ghi
 
 T1 làm trên frame Day 24, không mở box nào của 6 lô.
 
-P3 đối chiếu số lượt T1 với nhật ký. Mỗi lượt mở trong sáu lô ghi một dòng `opened=Y`. QC T6 dùng mẫu riêng.
+P3 đối chiếu số lượt T1 với `ket-qua/audit_log.csv`. Ngân sách đếm các dòng `opened=Y`, gồm lượt soi lại ở Vòng 3. Chạy script và QC T6 không tính vào 40 lượt.
 
 Cách rút box:
-- **Lô có cảnh báo:** mở 3 box bị lệch nặng nhất theo đúng chỉ số đã cảnh báo, rồi 1 box ngẫu nhiên cùng class (seed = mã nhóm).
+- **Lô có cảnh báo:** mở box bị lệch nặng nhất theo đúng chỉ số đã cảnh báo, rồi tối đa 2 box có cờ và 1 box ngẫu nhiên cùng class (seed `XYZ`). Ưu tiên frame khác để kiểm xem sai lệch có lặp lại. Tối đa 4 lượt/lô trong Vòng 2.
 - **Lô không cảnh báo:** mở 2 box Car và 1 box Cyclist ngẫu nhiên (seed = mã nhóm), trong bán kính 30 m để đủ điểm.
-- **Vòng 3 (xác minh):** sau khi sửa, mở lại 2 box **khác** các box đã mở ở vòng 2.
-- **Dự phòng:** dùng khi kết quả mở box mâu thuẫn với script. Lấy từ lô khác thì ghi "thay đổi" ở mục 5.
+- **Vòng 3 (xác minh):** với mỗi lô đã sửa, người xác minh mở ít nhất 2 box **khác** mẫu Vòng 2 để kiểm tra cải thiện.
+- **Dự phòng:** 4 lượt dành cho tín hiệu mơ hồ hoặc cần kiểm lớp hiếm như Truck/Bus ở `lo2`. Nếu phát hiện T1 đã mở box thuộc sáu lô Day 25, tính các lượt đó vào T1 và trừ khỏi dự phòng trước, sau đó giảm lượt Vòng 2 nếu cần. Khi điều chuyển lượt, ghi giờ và lý do ở mục 5.
 
 ## 4. Khi nào dừng, khi nào kết luận
 
@@ -83,3 +83,5 @@ Cách rút box:
 ## 5. Thay đổi sau khóa (ghi giờ và lý do)
 
 - Hợp nhất hai bản kế hoạch. Giữ ngưỡng và phân bổ 40 lượt của bản đã push, đồng bộ tên nhóm với `TEAM.md` và bổ sung cách ghi nhật ký, kiểm chéo, hoàn tác. Giờ thay đổi được ghi trong merge commit.
+- thay đổi 15:00: bổ sung thứ tự soi và ưu tiên 4 lượt dự phòng theo đề xuất P3 vì cần thống nhất cách xác nhận giữa các vòng. Phân bổ 40 lượt và các ngưỡng đã khóa được giữ nguyên.
+- thay đổi 15:33: ghi nhận khác biệt giữa bảng ngưỡng T2 và script P2 `fd6f277` sau khi tái lập kết quả. Dùng các khác biệt để chọn mẫu đối chứng và kiểm trực quan trước khi chốt lỗi. Xem các ngưỡng đã triển khai trong [ghi chú script](script_note.md).
