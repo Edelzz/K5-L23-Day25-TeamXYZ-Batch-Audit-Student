@@ -18,7 +18,7 @@
 - T4: thử phép sửa trong `local/` (không tốn lượt), đề xuất tham số cho nhóm; sau khi nhóm mở box xác nhận, chép `lo4_fixed.json` (Car scale 1,17 `--keep-base`) và `lo6_fixed.json` (`dz −0,44`) vào `ket-qua/`, chạy `batch_report_sau_sua.json`, kiểm chéo lo6 bằng số.
 - T5: viết phiếu lỗi TK-2 (lo4 L-SIZE).
 - T6: QC 18 box (lo3 bản gốc 8 box, lo4 bản sửa `lo4_fixed.json` 10 box, task 75): 16 `OK`, 2 `E6 nang` (box ma: lo3 s01f33 p3 pp_id 439 trên bụi cây; lo4 s02f27 p26 pp_id 973 box rỗng). Hai box lo3 có đáy "cao 0,63 m" (pp_id 40, 149) soi lại thấy do đoạn đường dốc làm sai ước lượng mặt đất → `OK`.
-- Dùng AI: được mentor cho phép (bài lab thực hành), AI hỗ trợ viết script, đọc số liệu và xem ảnh chụp CVAT; mọi kết luận do nhóm xác nhận.
+
 
 
 ## Phiếu cá nhân (điền trước T7)
