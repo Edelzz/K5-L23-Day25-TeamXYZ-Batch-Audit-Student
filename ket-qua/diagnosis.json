@@ -1,0 +1,78 @@
+{
+  "group": "XYZ",
+  "lots": {
+    "lo1": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "Cyclist",
+      "fix": {},
+      "evidence": "Cyclist_dxdy_centroid [0.172, -0.229] so với [0.012, -0.012] (n=58); bản thử dịch làm tăng L-Z nên giữ gốc; chưa soi Top/Side xác nhận L-XY; QC 10 box: 8 nang (7 E6), 0 chinh",
+      "verdict": "Hold",
+      "root_cause": "model",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "batch_report.json L-NONE; QC 11 box: 6 OK, 5 E6 nang (lỗi lẻ model lặp ở các lô), 0 chinh",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo3": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Script báo L-YAW (0.41, n=17) nhưng soi 3/3 box Vòng 2 đều là E4/E6; QC 8 box: 7 OK, 1 E6 nang, 0 chinh",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 3,
+      "final_file": ""
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "scale_l": 1.17,
+        "scale_w": 1.17,
+        "scale_h": 1.17,
+        "keep_base": true
+      },
+      "evidence": "Car 3.54x1.49x1.27 m (0% Bảng 4.3, rate_E3 0.288) -> sau scale 1.17x keep-base: 4.14x1.74x1.49 m (61%, rate_E3 0.012); Vòng 3 soi 2/2 OK; QC 10 box: 9 OK, 1 E6 nang",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 7,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "batch_report.json L-NONE; Vòng 2 soi 3 box (1 OK, 1 E1 lẻ, 1 E6 lẻ); QC 11 box: 7 OK, 4 E6 nang (box ma bụi cây/cột), 0 chinh",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 3,
+      "final_file": ""
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "all",
+      "fix": {
+        "dz": -0.44
+      },
+      "evidence": "Đáy Car - ground +0.518 m, rate_E2 0.703; soi 3 Car đều lơ lửng; sau dz=-0.44: +0.078 m, rate_E2 0.370; QC 10/10 OK",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 4,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}

@@ -20,42 +20,42 @@ lo2,s02f22,p10,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6
 lo2,s02f22,p19,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,P1 reports OK after review.
 lo2,s05f28,p10,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,P1 reports OK after review.
 lo2,s05f28,p31,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,P1 reports OK after review.
-lo3,s01f33,p2,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s01f33,p3,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f45,p4,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f45,p10,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f45,p35,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f45,p40,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s04f59,p1,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s05f12,p30,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo4,s02f06,p6,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo4,s02f06,p7,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo4,s02f27,p13,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo4,s02f27,p26,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo4,s03f52,p38,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo4,s04f07,p14,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo4,s04f27,p2,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo4,s04f27,p15,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo4,s05f09,p9,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo4,s05f09,p23,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,,,,
-lo5,s01f18,p6,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s01f40,p37,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s02f33,p3,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s02f33,p5,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s02f33,p14,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s02f33,p29,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s04f13,p7,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s04f13,p11,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s04f58,p16,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s05f19,p4,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s05f19,p9,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo6,s01f43,p3,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s01f56,p34,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s03f57,p10,Cyclist,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s03f57,p13,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s03f57,p24,Cyclist,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s04f47,p6,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s05f41,p11,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s05f41,p12,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s05f41,p20,Cyclist,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
-lo6,s05f41,p25,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,,,,
+lo3,s01f33,p2,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,OK,,"pp_id 91 30m: 49 diem, day sat mat dat (-0.18), kich thuoc Cyclist hop ly"
+lo3,s01f33,p3,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,E6,nang,"pp_id 439 9m: soi CVAT - box ma tren bui cay, khong phai Cyclist"
+lo3,s03f45,p4,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,OK,,"pp_id 40 25m: soi CVAT - doan duong doc, day box sat mat dat; so 0.63 m do uoc luong mat dat sai"
+lo3,s03f45,p10,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,OK,,"pp_id 149 15m: soi CVAT - vet mat dat cham day box o Side/Front, kich thuoc Cyclist hop ly"
+lo3,s03f45,p35,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,OK,,"pp_id 250 18m: 24 diem, day sat mat dat, Car 3.82x1.65x1.46"
+lo3,s03f45,p40,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,OK,,"pp_id 303 38m: 24 diem, Car 3.50 m hoi ngan nhung trong dung sai 15%"
+lo3,s04f59,p1,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,OK,,"pp_id 760 22m: 93 diem, day sat mat dat"
+lo3,s05f12,p30,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P2,OK,,"pp_id 855 46m: 20 diem, day sat mat dat"
+lo4,s02f06,p6,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,OK,,"pp_id 93 32m (ban sua): 200 diem, day +0.17 m"
+lo4,s02f06,p7,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,OK,,"pp_id 584 31m: 48 diem, day sat mat dat"
+lo4,s02f27,p13,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,OK,,"pp_id 836 42m (ban sua): soi CVAT - diem nam trong box, Car 3.83x1.74x1.52; xa nen mat dat it diem, khong thay lo lung"
+lo4,s02f27,p26,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,E6,nang,"pp_id 973 43m (ban sua): soi CVAT - box rong gan nhu khong co diem, tach khoi cac xe khac -> box ma"
+lo4,s03f52,p38,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,OK,,"pp_id 341 26m (ban sua): 60 diem, day sat mat dat, 4.27x1.75x1.44"
+lo4,s04f07,p14,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,OK,,"pp_id 37 31m: 99 diem, cung huong Car canh (4 do)"
+lo4,s04f27,p2,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,OK,,"pp_id 883 13m (ban sua): 1224 diem, day +0.21 m"
+lo4,s04f27,p15,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,OK,,"pp_id 833 31m (ban sua): 140 diem, day +0.22 m"
+lo4,s05f09,p9,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,OK,,"pp_id 257 12m (ban sua): 1114 diem, day +0.30 m (sat nguong)"
+lo4,s05f09,p23,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P2,OK,,"pp_id 330 29m (ban sua): 67 diem, day sat mat dat"
+lo5,s01f18,p6,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,pp_id=49 cam09 + LiDAR khop xe bac dung huong va day sat mat duong
+lo5,s01f40,p37,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,pp_id=413 cam05 + 792 diem LiDAR khop xe xanh dam dung huong
+lo5,s02f33,p3,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,E6,nang,pp_id=917 cam08 box ma dat vao cot den/bui cay tren dai phan cach (3 diem)
+lo5,s02f33,p5,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,pp_id=264 cam09 + 330 diem LiDAR khop xe trang dung huong
+lo5,s02f33,p14,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,pp_id=751 cam01 xe bac phia truoc (42m) dung huong va kich thuoc hop ly
+lo5,s02f33,p29,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,pp_id=617 cam01 + 195 diem LiDAR khop xe den di cung chieu
+lo5,s04f13,p7,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,E6,nang,pp_id=235 cam01 box ma tren mat duong trong/lan can (2 diem LiDAR)
+lo5,s04f13,p11,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,E6,nang,pp_id=801 cam06 box ma dat vao hang rao/bui cay (11 diem; khong co xe)
+lo5,s04f58,p16,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,pp_id=735 cam01 + 36 diem LiDAR khop xe may/xe dap lan phai dung huong
+lo5,s05f19,p4,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,OK,,pp_id=824 cam09 + 1412 diem LiDAR khop xe nau dung huong (10.5m)
+lo5,s05f19,p9,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P3,E6,nang,pp_id=405 cam06 box ma dat vao bui cay ven duong (khong co xe)
+lo6,s01f43,p3,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,pp_id=919 (Car): LiDAR hinh chu L khop canh va yaw; view ben/truoc day sat mat dat sau dz=-0.44
+lo6,s01f56,p34,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,"pp_id=107 (Car): diem can/noc xe nam gon trong box, yaw dung; day sat mat dat"
+lo6,s03f57,p10,Cyclist,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,"pp_id=507 (Cyclist): cum diem Cyclist nam giua box, day sat mat dat; khop cam03 lan xe dap ben phai"
+lo6,s03f57,p13,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,pp_id=241 (Car): diem canh xe khop mep box va yaw; view ben/truoc day sat mat dat
+lo6,s03f57,p24,Cyclist,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,"pp_id=207 (Cyclist): o xa diem thua nhung cot diem dung nam trong box, day sat mat dat"
+lo6,s04f47,p6,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,pp_id=48 (Car): dam diem chu L sac net khop khit box va yaw; day sat mat dat
+lo6,s05f41,p11,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,pp_id=698 (Car): diem than xe khop canh phai box va yaw; day sat mat dat
+lo6,s05f41,p12,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,pp_id=595 (Car): diem xe khop mep box va yaw; day sat mat dat
+lo6,s05f41,p20,Cyclist,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,"pp_id=873 (Cyclist): cum diem Cyclist trong box gan le duong, day sat mat dat; khop cam01"
+lo6,s05f41,p25,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,pp_id=27 (Car): dam diem chu L khop khit box; view ben/truoc day sat mat dat
