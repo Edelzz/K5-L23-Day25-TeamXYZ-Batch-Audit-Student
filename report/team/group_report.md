@@ -29,7 +29,7 @@ Các cờ dưới đây được tái lập khi chạy lại commit `fd6f277` tr
 
 ## T4 · Bàn giao của P1
 
-P4 báo `lo6` nằm trên máy P4 tại **task 36 / job 37** (`D25-TEAMXYZ-lo6`, 6 frame, 192 cuboid). Bàn giao cuối của P4 ghi đã soi `lo5` tại **task 38 / job 39**, còn `task_map.csv` trong gói ghi **60 / 64**. P4 cần xác nhận ID dùng cho QC. Task bản sửa `lo4` là **task 39 / job 40** theo bàn giao P4. Task 44 / job 48 là bộ T1 riêng.
+P4 báo `lo6` nằm trên máy P4 tại **task 36 / job 37** (`D25-TEAMXYZ-lo6`, 6 frame, 192 cuboid). P4 xác nhận `lo5` có task gốc **60 / 64 trên máy P3** và bản mirror **38 / 39 trên máy P4**, cùng dữ liệu pre-label gốc 182 cuboid. P4 đã soi trên mirror. Task bản sửa `lo4` là **task 39 / job 40** theo bàn giao P4. Task 44 / job 48 là bộ T1 riêng.
 
 Vòng 1 bàn giao `lo1` cho P2 kiểm hướng lệch Cyclist và `lo2` cho P2 kiểm đối chứng trước khi cân nhắc phép sửa. Ở Vòng 2, P4 mở giúp P1 bốn box trên job 37. Nhật ký dùng `reviewer=P4` cho người mở thực tế và ghi P1 là người phụ trách lô. [Nhật ký audit](../../ket-qua/audit_log.csv)
 
@@ -55,9 +55,24 @@ P4 xác minh trực quan `lo4` trên `s02f27/p9` và `s04f07/p6`, đúng `pp_id=
 
 Ở `lo5`, P4 ghi `s01f40/p5` (`pp_id=333`) là E1, Car quay ngược khoảng 180° theo camera mà script không gắn cờ. `s05f19/p27` (`852`) là E6, box Cyclist ma theo LiDAR và quan sát tại vỉa hè. `s02f33/p11` (`186`) là OK khi kiểm LiDAR và camera dù script gắn E2. Ba lượt này đã đưa vào `audit_log.csv` làm nguồn cho T5. P4 giữ `L-NONE` cho `lo3` và không ghi thêm lượt Vòng 3 ở lô đó.
 
-### Quyết định tạm thời của P1 cho `lo1`
+### Phiên bản `lo1` cho QC
 
-Thử riêng dịch 69 Cyclist `dx = −0,30 m`, `dy = +0,40 m` trên máy chung. Chỉ số tâm–điểm giảm từ `(0,172; −0,229)` xuống `(0,041; 0,001)` m, nhưng phần dư đáy–ground tăng từ `0,209` lên `0,314 m` trên 67 box có ground và phát cờ `L-Z` mới. Phép dịch giữ nguyên độ cao box, nên thay đổi này đến từ vùng ground được ước lượng sau khi dời footprint. Chưa giữ bản thử. Cần xem Top và Side trên ba Cyclist gốc `s01f29/p9` (`pp_id=56`), `s01f59/p22` (`536`) và `s03f21/p19` (`309`) nếu còn ngân sách. Các box này chưa được tính lượt soi.
+Thử riêng dịch 69 Cyclist `dx = −0,30 m`, `dy = +0,40 m` trên máy chung. Chỉ số tâm–điểm giảm từ `(0,172; −0,229)` xuống `(0,041; 0,001)` m, nhưng phần dư đáy–ground tăng từ `0,209` lên `0,314 m` trên 67 box có ground và phát cờ `L-Z` mới. Phép dịch giữ nguyên độ cao box, nên thay đổi này đến từ vùng ground được ước lượng sau khi dời footprint. **P1 chốt lấy pre-label gốc của `lo1` để rút QC.** Tín hiệu `L-XY` còn cần soi Top và Side. Các mẫu ứng viên `s01f29/p9` (`pp_id=56`), `s01f59/p22` (`536`) và `s03f21/p19` (`309`) chưa được tính lượt soi. Phán quyết lô sẽ dựa trên bằng chứng sau QC.
+
+Mẫu P2 đề xuất để kiểm tra `lo1` trên ba frame khác nhau đã khớp định danh trong JSON gốc: `s03f49/p7` (`pp_id=823`), `s01f29/p37` (`339`) và `s05f39/p24` (`658`). Vector tâm box trừ tâm điểm lần lượt là `(0,263; −0,232)`, `(0,383; −0,089)` và `(0,094; −0,397)` m. Các vector này cùng dấu nhưng còn chịu ảnh hưởng của mặt vật thể mà LiDAR nhìn thấy. Với `lo2`, kiểm ba box P2 rút bằng seed `XYZ`: `s01f05/p14` Car, `s01f44/p9` Car và `s01f44/p18` Cyclist. JSON gốc của ba box này không có `pp_id`, nên dùng frame và vị trí tâm để tìm trong CVAT. Chưa có lượt soi nào được ghi từ danh sách này.
+
+Kiểm bằng số cho sáu mẫu của P2, chưa xem trực quan. Cột lệch XY dùng độ lớn vector từ tâm điểm LiDAR bên trong box đến tâm box. Cột đáy so với ground dùng ước lượng ground cục bộ của script.
+
+| Lô / mẫu | Lệch XY gốc → bản thử | Đáy trừ ground (bản gốc) | Ghi nhận |
+| --- | ---: | ---: | --- |
+| `lo1 s03f49/p7` | `0,351 → 0,102 m` | `+0,118 m` | Bản thử giảm lệch tâm điểm. |
+| `lo1 s01f29/p37` | `0,394 → 0,136 m` | `+0,491 m` | E2 còn sau phép dịch XY. |
+| `lo1 s05f39/p24` | `0,408 → 0,199 m` | `+0,416 m` | E2 còn sau phép dịch XY. |
+| `lo2 s01f05/p14` | `0,387 m` | `+0,156 m` | Chiều cao `1,30 m`, dưới Bảng 4.3 (`1,40 m`). |
+| `lo2 s01f44/p9` | `1,215 m` | `+0,107 m` | Ưu tiên soi Top vì tâm điểm lệch mạnh dù kích thước nằm trong Bảng 4.3. |
+| `lo2 s01f44/p18` | `0,355 m` | `+0,046 m` | Đáy và kích thước trong ngưỡng kiểm bằng số. |
+
+Trên trục của phép dịch thử, ba Cyclist `lo1` cùng dấu với độ lệch chiếu khoảng `0,30–0,37 m`. Số đo này chưa xác nhận lệch hình học cỡ `0,50 m` khi soi Top. Giữ nguyên nguồn nhãn QC và số lượt mở trong nhật ký.
 
 ## T5 · Bằng chứng lỗi model để P3 tổng hợp
 
@@ -77,6 +92,16 @@ Hai ví dụ P4 ở `lo5` dùng được cho phiếu lỗi T5. Car `s01f40/p5` (
 
 Đối chiếu Day 24: báo cáo Gold ghi 10 E2 ở lượt K1 của L1 và 32 E6 ở lượt K2 của L4. Day 25 có cùng hai dạng lỗi trong quan sát, lần lượt là `lo6` có ba Car lơ lửng và `lo5` có Cyclist ma. Số Day 24 lấy từ kiểm chéo annotation, số Day 25 ở đây lấy từ mẫu có chủ đích, nên dùng để đối chiếu kiểu lỗi.
 
-## T6–T8 · Chờ dữ liệu thực hiện
+## T6 · Bàn giao bộ nhãn cho QC
+
+[Danh sách 60 box QC](../../ket-qua/qc.csv) đã rút bằng seed `XYZ`, theo thứ tự `lo1`–`lo6` là **10, 11, 8, 10, 11, 10**. Nguồn là `lo4_fixed.json`, `lo6_fixed.json` và pre-label gốc của `lo1`, `lo2`, `lo3`, `lo5`. Cột `reviewer`, `code`, `level` và `note` chỉ điền sau khi chấm thực tế. Dùng task CVAT khớp `lot_sha256` của mẫu.
+
+Trên máy P1, dùng task 45/job 49 cho `lo1` và task 46/job 50 cho `lo2`. P4 chia mẫu theo máy giữ đúng phiên bản, gồm bản sửa `lo4` tại task 39/job 40. Với `lo5`, task gốc 60/job 64 trên máy P3 và mirror 38/job 39 trên máy P4 dùng cùng dữ liệu theo xác nhận của P4. Với `lo6`, job 37 là bản gốc, QC cần task hiển thị `lo6_fixed.json`.
+
+Nhật ký hợp nhất ở commit `98c76f9` ghi 17/40 lượt soi T4. `TK-1`, `TK-2`, `TK-3` có trong commit này; phiếu `lo6` của P4 đã lên với mã `TK-4` ở `bad6436`.
+
+## T7–T8 · Chờ dữ liệu thực hiện
 
 Điền phép sửa giữ lại, QC và quyết định của từng lô khi có nhật ký T4 và mẫu QC trên đúng phiên bản cuối. P1 cùng P4 tổng hợp quyết định. Sau phản biện, ghi bằng chứng cho quyết định giữ hoặc đổi và điều nhóm bỏ sót.
+
+[Báo cáo cá nhân P1 và exit ticket](2A202603278_NguyenVanNhat.md).
