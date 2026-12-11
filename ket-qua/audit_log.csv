@@ -3,3 +3,11 @@ lo6,s01f56,p5,Car,2,P4,Y,E2,nang,lot,N,P4 soi giup P1 tren job 37; pp_id=580; vi
 lo6,s04f47,p14,Car,2,P4,Y,E2,nang,lot,N,P4 soi giup P1 tren job 37; pp_id=818; day tuyet doi 1.22 m va cao hon mat duong
 lo6,s03f57,p7,Car,2,P4,Y,E2,nang,lot,N,P4 soi giup P1 tren job 37; pp_id=784; view ben thay vach diem mat dat nam duoi day box
 lo6,s05f41,p22,Cyclist,2,P4,Y,E1,nang,class,N,P4 soi giup P1 tren job 37; pp_id=776; lech Car 154.5 do; camera thay xe xung quanh cung chieu; diem thua nen con nghi E6
+lo4,s02f27,p9,Car,3,P4,Y,OK,,lot,Y,pp_id=324 (11.7 m): P4 xac minh job 40 sau scale 1.17x giu day. Box khop dam diem va cam01/cam03. Khong thay lech XY.
+lo4,s04f07,p6,Car,3,P4,Y,OK,,lot,Y,pp_id=156 (5.0 m): P4 xac minh job 40 sau scale 1.17x giu day. Box khop noc va can xe. Khong thay lech XY.
+lo4,s02f06,p26,Car,2,P2,Y,E4,nang,box,N,pp_id=255 mo xem 15:46 (trung box P3 da soi): L3.02 W1.41 H1.24
+lo6,s01f56,p34,Car,3,P2,N,OK,,lot,Y,pp_id=107 kiem bang so (khong mo CVAT) sau dz -0.44: day - mat dat 0.53 -> 0.09 m
+lo6,s01f43,p7,Cyclist,3,P2,N,OK,,lot,Y,pp_id=620 kiem bang so (khong mo CVAT) sau dz -0.44: day - mat dat 0.56 -> 0.12 m
+lo5,s01f40,p5,Car,2,P4,Y,E1,nang,box,N,pp_id=333 (3.3m; khong co script): camera cam01/cam05 xe Mercedes trang ben trai di cung chieu ego nhung yaw box=3.1361 rad (~180 deg) bi nguoc dau
+lo5,s02f33,p11,Car,2,P4,Y,OK,,box,N,"pp_id=186 (7.2m; co E2): LiDAR + cam01 khop xe nho lan nguoc chieu, day sat mat duong (z=-0.8726)"
+lo5,s05f19,p27,Cyclist,2,P4,Y,E6,nang,box,N,"pp_id=852 (11.7m; co E2): box ma tren via he/bui cay ben phai, LiDAR ben trong rong khong co diem Cyclist"

@@ -1,7 +1,7 @@
 
 # Báo cáo nhóm · Day 25 · XYZ
 
-Lớp L2-L3 · [Phân công P1–P4](../../TEAM.md) · Bản cập nhật đến phần đo của T4.
+Lớp L2-L3 · [Phân công P1–P4](../../TEAM.md) · Bản cập nhật T4 sau commit `85e37a1` của P2 và bàn giao Vòng 3 của P4.
 
 ## T1 · Công sửa pre-label
 
@@ -13,12 +13,12 @@ Các cờ dưới đây được tái lập khi chạy lại commit `fd6f277` tr
 
 | Lô | Cờ script | Bằng chứng so với lô cùng model | Sửa giữ lại / QC / quyết định |
 | --- | --- | --- | --- |
-| `lo1` | `L-XY` Cyclist | Tâm box trừ tâm điểm sau hiệu chỉnh thiên lệch là `(0,172; −0,229)` m, so với `(0,012; −0,012)` m, `n=58`; độ lớn chênh khoảng `0,270` m. | Chờ soi view Top và kiểm hướng lệch. |
+| `lo1` | `L-XY` Cyclist | Tâm box trừ tâm điểm sau hiệu chỉnh thiên lệch là `(0,172; −0,229)` m, so với `(0,012; −0,012)` m, `n=58`; độ lớn chênh khoảng `0,270` m. | Giữ pre-label gốc trong bộ hiện tại. Chờ soi Top để chốt lỗi, bản thử hết `L-XY` nhưng phát cờ mới `L-Z`. |
 | `lo2` | Không cờ lô | Car có vector `(0,160; 0,001)` m, so với `(0,025; 0,049)` m, chênh khoảng `0,143` m. Tỷ lệ Cyclist hợp Bảng 4.3 là 53% so với 97%, các chiều lệch khác hướng. | Chờ mẫu đối chứng. Tách trường hợp Truck nghi E6 khỏi quyết định cấp lô. |
-| `lo3` | Tín hiệu `L-YAW` Cyclist | 41% trên 17 cặp, so với mốc 20%. | Chờ kiểm đầu–đuôi bằng camera. |
-| `lo4` | `L-SIZE` Car | Trung vị `3,540 × 1,486 × 1,274` m. 0% hợp Bảng 4.3 trên 135 Car, so với 57%. | Chờ soi và xác minh tham số sửa. |
-| `lo5` | Không cờ lô | Trung vị đáy Car cao hơn mặt đất `0,143` m, dưới ngưỡng `0,20` m. Pedestrian có 10 mẫu ground, chưa đạt điều kiện kết luận theo script. | P1 xác minh ở Vòng 3 nếu nhận được bản sửa. |
-| `lo6` | `L-Z` Car và Cyclist, tín hiệu `L-YAW` Cyclist | Đáy cao hơn mặt đất `0,518/0,555` m, so với `0,079/0,116` m (`n=117/56`). Yaw 37% trên 27 cặp, so với 20%. | Có bản thử `dz = −0,44 m` cục bộ, chờ soi và kiểm chéo. |
+| `lo3` | Tín hiệu `L-YAW` Cyclist | 41% trên 17 cặp, so với mốc 20%. P2 báo P3 soi camera 3/3 trường hợp là E4/E6. | P4 giữ `L-NONE`, không sửa và không thêm lượt Vòng 3. |
+| `lo4` | `L-SIZE` Car | Trung vị `3,540 × 1,486 × 1,274` m. 0% hợp Bảng 4.3 trên 135 Car, so với 57%. | Giữ `lo4_fixed.json` sau hai lượt P4 xác minh. Sau sửa hết `L-SIZE`, tỷ lệ đạt bảng lên 61%, `rate_E3` giảm 0,288 → 0,012. Chờ QC. |
+| `lo5` | Không cờ lô | Trung vị đáy Car cao hơn mặt đất `0,143` m, dưới ngưỡng `0,20` m. P4 soi 3 box, thấy 1 E1, 1 E6 và 1 OK. | P4 giữ `L-NONE` và pre-label gốc. Không có bản sửa cấp lô cho P1 xác minh ở Vòng 3. |
+| `lo6` | `L-Z` Car và Cyclist, tín hiệu `L-YAW` Cyclist | Đáy cao hơn mặt đất `0,518/0,555` m, so với `0,079/0,116` m (`n=117/56`). Yaw 37% trên 27 cặp, so với 20%. | `lo6_fixed.json` đã có trong `85e37a1`. Kiểm chéo bằng số đạt. Còn lượt soi Vòng 3 sau sửa và QC. |
 
 ### Khác biệt giữa bảng ngưỡng T2 và script P2
 
@@ -29,7 +29,7 @@ Các cờ dưới đây được tái lập khi chạy lại commit `fd6f277` tr
 
 ## T4 · Bàn giao của P1
 
-P4 báo `lo6` nằm trên máy P4 tại **task 36 / job 37** (`D25-TEAMXYZ-lo6`, 6 frame, 192 cuboid). P4 đã nhận `lo5` tại **task 60 / job 64** và dự kiến soi `s01f40/p5` (`pp_id=333`), `s02f33/p11` (`186`) và `s05f19/p27` (`852`). Các ID task/job `lo1`–`lo4` chưa có trong hồ sơ trên máy P1. Task 44 / job 48 là bộ T1 riêng.
+P4 báo `lo6` nằm trên máy P4 tại **task 36 / job 37** (`D25-TEAMXYZ-lo6`, 6 frame, 192 cuboid). Bàn giao cuối của P4 ghi đã soi `lo5` tại **task 38 / job 39**, còn `task_map.csv` trong gói ghi **60 / 64**. P4 cần xác nhận ID dùng cho QC. Task bản sửa `lo4` là **task 39 / job 40** theo bàn giao P4. Task 44 / job 48 là bộ T1 riêng.
 
 Vòng 1 bàn giao `lo1` cho P2 kiểm hướng lệch Cyclist và `lo2` cho P2 kiểm đối chứng trước khi cân nhắc phép sửa. Ở Vòng 2, P4 mở giúp P1 bốn box trên job 37. Nhật ký dùng `reviewer=P4` cho người mở thực tế và ghi P1 là người phụ trách lô. [Nhật ký audit](../../ket-qua/audit_log.csv)
 
@@ -42,14 +42,40 @@ Vòng 1 bàn giao `lo1` cho P2 kiểm hướng lệch Cyclist và `lo2` cho P2 k
 
 Ba Car trên ba frame cùng lơ lửng, củng cố `L-Z` khi đối chiếu trung vị Car và Cyclist. Cờ yaw mới có một mẫu camera. `s02f34/p8` (`pp_id=234`) là mẫu yaw thứ hai có thể soi nếu P3 điều phối lượt dự phòng. Chưa có cơ sở xoay Cyclist cả lô.
 
-Bản thử `lo6` với `dz = −0,44 m` giữ đủ 192 box. Trung vị đáy trừ mặt đất giảm từ `0,518` xuống `0,078 m` cho Car và từ `0,555` xuống `0,115 m` cho Cyclist, sát mốc `0,079/0,116 m` của các lô đối chiếu. Cờ E2 giảm **135 → 71**. Cờ lô `L-Z` biến mất trong lần đo lại; tín hiệu yaw vẫn còn. P2 kiểm ít nhất hai box khác trên bản thử ở Vòng 3 trước khi nhóm giữ tệp sửa. [Nhật ký sửa](../../ket-qua/fix_log.csv)
+Bản sửa `lo6` với `dz = −0,44 m` giữ đủ 192 box. Trung vị đáy trừ mặt đất giảm từ `0,518` xuống `0,078 m` cho Car và từ `0,555` xuống `0,115 m` cho Cyclist, sát mốc `0,079/0,116 m` của các lô đối chiếu. Cờ E2 giảm **135 → 71**. Cờ lô `L-Z` biến mất trong lần đo lại. Giữ nguyên yaw vì cờ còn lại chỉ được đối chiếu trực quan ở một box. [Nhật ký sửa](../../ket-qua/fix_log.csv)
 
-Hai box dành cho P2 xác minh Vòng 3, tách khỏi bốn box của Vòng 2. Cột cuối là kết quả đo dự kiến từ bản thử theo ground ước lượng. P2 xác nhận bằng view Side trên task bản đã sửa trước khi điền `rechecked`.
+P2 đã kiểm chéo bằng số trên hai box khác mẫu Vòng 2. Số đo tái lập trên máy P1 từ `lo6_fixed.json` khớp với kết quả P2. CVAT máy P2 lỗi 500, nên hai phép đo này không phát sinh lượt mở và vẫn cần xem trực quan sau sửa.
 
-| Frame / box | `pp_id` | Class | Đáy trừ ground, trước → sau thử |
+| Frame / box | `pp_id` | Class | Đáy trừ ground, trước → sau sửa |
 | --- | ---: | --- | --- |
 | `s01f56/p34` | 107 | Car | `0,532 → 0,092 m` |
 | `s01f43/p7` | 620 | Cyclist | `0,560 → 0,120 m` |
+
+P4 xác minh trực quan `lo4` trên `s02f27/p9` và `s04f07/p6`, đúng `pp_id=324` và `156` trong tệp sửa. P4 ghi OK cả hai và không thấy lệch tâm. Do phép scale giữ tâm XY và thay đổi tập điểm bên trong box, cờ `L-XY` mới được ghi là cảnh báo nhầm của phép đo tâm điểm. Hai lượt đã đưa vào `audit_log.csv`.
+
+Ở `lo5`, P4 ghi `s01f40/p5` (`pp_id=333`) là E1, Car quay ngược khoảng 180° theo camera mà script không gắn cờ. `s05f19/p27` (`852`) là E6, box Cyclist ma theo LiDAR và quan sát tại vỉa hè. `s02f33/p11` (`186`) là OK khi kiểm LiDAR và camera dù script gắn E2. Ba lượt này đã đưa vào `audit_log.csv` làm nguồn cho T5. P4 giữ `L-NONE` cho `lo3` và không ghi thêm lượt Vòng 3 ở lô đó.
+
+### Quyết định tạm thời của P1 cho `lo1`
+
+Thử riêng dịch 69 Cyclist `dx = −0,30 m`, `dy = +0,40 m` trên máy chung. Chỉ số tâm–điểm giảm từ `(0,172; −0,229)` xuống `(0,041; 0,001)` m, nhưng phần dư đáy–ground tăng từ `0,209` lên `0,314 m` trên 67 box có ground và phát cờ `L-Z` mới. Phép dịch giữ nguyên độ cao box, nên thay đổi này đến từ vùng ground được ước lượng sau khi dời footprint. Chưa giữ bản thử. Cần xem Top và Side trên ba Cyclist gốc `s01f29/p9` (`pp_id=56`), `s01f59/p22` (`536`) và `s03f21/p19` (`309`) nếu còn ngân sách. Các box này chưa được tính lượt soi.
+
+## T5 · Bằng chứng lỗi model để P3 tổng hợp
+
+Đối chiếu `flags.csv` với 1.060 box pre-label trong 50 m cho 516 cờ script. Mỗi ô dưới đây là **số cờ / số box** trên pre-label gốc theo khoảng cách ngang, chưa qua sửa. Cờ script và quan sát CVAT được tổng hợp riêng.
+
+| Lô / class | Mã cờ | <15 m | 15–<30 m | 30–50 m |
+| --- | --- | ---: | ---: | ---: |
+| `lo4` Car | E3 | 15/28 | 18/51 | 15/56 |
+| `lo5` Car | E2 | 8/29 | 13/36 | 15/58 |
+| `lo5` Cyclist | E6 | 0/4 | 0/24 | 0/21 |
+| `lo6` Car | E2 | 29/32 | 32/51 | 30/45 |
+| `lo6` Cyclist | E2 | 9/9 | 25/31 | 6/19 |
+
+`lo4` cho thấy Car bị co tương đối đều ở cả ba chiều, đi kèm cờ E3 qua cả ba khoảng cách. `lo6` có E2 lặp trên Car và Cyclist, giảm sau khi hạ đáy. Đây là dấu hiệu cho phép kiểm tra bước xuất kích thước và quy ước cao độ của pipeline. Chưa có bằng chứng để chốt nguyên nhân gốc cụ thể.
+
+Hai ví dụ P4 ở `lo5` dùng được cho phiếu lỗi T5. Car `s01f40/p5` (`pp_id=333`, 3,3 m) quay ngược khoảng 180° theo `cam01/cam05`. Cyclist `s05f19/p27` (`pp_id=852`, 11,7 m) là box ma ở vỉa hè theo soi LiDAR dù script chưa gắn E6. Cả hai là quan sát lẻ trong mẫu, chưa đủ để suy ra tỷ lệ lỗi lô. Xem [nhật ký audit](../../ket-qua/audit_log.csv) để giữ nguyên nguồn quan sát.
+
+Đối chiếu Day 24: báo cáo Gold ghi 10 E2 ở lượt K1 của L1 và 32 E6 ở lượt K2 của L4. Day 25 có cùng hai dạng lỗi trong quan sát, lần lượt là `lo6` có ba Car lơ lửng và `lo5` có Cyclist ma. Số Day 24 lấy từ kiểm chéo annotation, số Day 25 ở đây lấy từ mẫu có chủ đích, nên dùng để đối chiếu kiểu lỗi.
 
 ## T6–T8 · Chờ dữ liệu thực hiện
 

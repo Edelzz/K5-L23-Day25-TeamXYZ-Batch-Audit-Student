@@ -62,6 +62,8 @@ Lệnh: `python src/batch_checks.py data --fixed ket-qua --out ket-qua/batch_rep
 | lo5 | – | – | |
 | lo6 | L-Z + L-YAW (dấu hiệu) | L-YAW (dấu hiệu) | L-Z hết, rate_E2 0,703 → 0,370. Xác minh số (P2) trên 2 box khác mẫu Vòng 2: s01f56 p34 (Car, pp_id 107) đáy − mặt đất 0,53 → 0,09 m; s01f43 p7 (Cyclist, pp_id 620) 0,56 → 0,12 m, bằng mức các lô khác (Car 0,08, Cyclist 0,12). L-YAW: P4 soi 1 Cyclist là lỗi lẻ (E1/E6), không đủ bằng chứng xoay cả lô |
 
+Kiểm trực quan của P4 sau scale `lo4` tại `s02f27/p9` (`pp_id=324`) và `s04f07/p6` (`156`) đều OK. Cờ `L-XY` sau sửa có `Car_dxdy_centroid = [−0,145; 0,092] m`, nhưng P4 không thấy lệch tâm trên hai Car. Phép scale giữ tọa độ tâm và có thể đổi tập điểm LiDAR nằm trong box, đặc biệt khi chỉ thấy mặt xe hướng về cảm biến.
+
 Bài học cho script: quy tắc L-YAW (so với Car gần nhất) nhầm khi model nhận nhầm vật tĩnh thành Cyclist; quy tắc L-XY phải đọc cùng phép sửa vừa áp (co giãn làm đổi tâm điểm).
 
 ## 5. Thay đổi trong script (để kiểm lại)
