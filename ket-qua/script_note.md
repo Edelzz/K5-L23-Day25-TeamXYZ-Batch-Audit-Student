@@ -49,7 +49,22 @@ Ghi chú lỗi lẻ: lo2 có 1 Truck ở s05f28:p26 cách cảm biến ~0 m, ngh
 - **Sai class (E4), thiếu box (E5), occluded (E8)**: script không đo. Bù bằng mẫu ngẫu nhiên (seed = mã nhóm) ở mỗi lô và QC 60 box.
 - **Class ít box** (Truck 11, Bus 4 ở lo2; Pedestrian ≤ 14 mỗi lô): không đủ mẫu cho quy tắc lô, chỉ xem như lỗi lẻ, ghi phiếu.
 
-## 4. Thay đổi trong script (để kiểm lại)
+## 4. Sau khi sửa (`batch_report_sau_sua.json`)
+
+Lệnh: `python src/batch_checks.py data --fixed ket-qua --out ket-qua/batch_report_sau_sua.json`, với `lo4_fixed.json` (Car `--scale-l/w/h 1.17 --keep-base`) và `lo6_fixed.json` (`--dz -0.44`). Kết quả các cờ:
+
+| Lô | Trước sửa | Sau sửa | Ghi chú |
+|---|---|---|---|
+| lo1 | L-XY Cyclist | L-XY Cyclist | chưa sửa, chờ kết quả soi của P1 |
+| lo2 | – | – | |
+| lo3 | L-YAW (dấu hiệu) | L-YAW (dấu hiệu) | **cảnh báo nhầm**: P3 soi camera 3/3 Cyclist bị cờ là E4/E6 (xe đạp không người, cây), không phải xe đạp quay ngược → L-NONE |
+| lo4 | L-SIZE Car | L-XY Car (lệch 0,22 m) | L-SIZE hết: Car 3,54×1,49×1,27 → 4,14×1,74×1,49 m, trong Bảng 4.3 0 % → 61 %, rate_E3 0,288 → 0,012. Cờ L-XY mới là **cảnh báo nhầm của chính phép sửa**: phóng box 1,17 lần quanh tâm làm tập điểm trong box đổi, tâm điểm dịch theo (trước sửa lo4 Car (−0,06; 0,05) m, bình thường). Phép sửa không dịch x, y nên không có lỗi tâm mới |
+| lo5 | – | – | |
+| lo6 | L-Z + L-YAW (dấu hiệu) | L-YAW (dấu hiệu) | L-Z hết, rate_E2 0,703 → 0,370. Xác minh số (P2) trên 2 box khác mẫu Vòng 2: s01f56 p34 (Car, pp_id 107) đáy − mặt đất 0,53 → 0,09 m; s01f43 p7 (Cyclist, pp_id 620) 0,56 → 0,12 m, bằng mức các lô khác (Car 0,08, Cyclist 0,12). L-YAW: P4 soi 1 Cyclist là lỗi lẻ (E1/E6), không đủ bằng chứng xoay cả lô |
+
+Bài học cho script: quy tắc L-YAW (so với Car gần nhất) nhầm khi model nhận nhầm vật tĩnh thành Cyclist; quy tắc L-XY phải đọc cùng phép sửa vừa áp (co giãn làm đổi tâm điểm).
+
+## 5. Thay đổi trong script (để kiểm lại)
 
 - Khối `if __name__ == "__main__": main()` giữ ở cuối file, nên chạy dòng lệnh và import cùng thấy mọi quy tắc.
 - `run()` chạy 2 lượt: lượt 1 tính `lot_stats` cho cả 6 lô (vào `PEERS`), lượt 2 mới chạy các quy tắc lô, để mỗi quy tắc so được với các lô còn lại.
