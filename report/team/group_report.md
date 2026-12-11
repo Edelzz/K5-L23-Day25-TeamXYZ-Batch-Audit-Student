@@ -1,7 +1,7 @@
 
 # Báo cáo nhóm · Day 25 · XYZ
 
-Lớp L2-L3 · [Phân công P1–P4](../../TEAM.md) · Bản cập nhật T4 sau commit `85e37a1` của P2 và bàn giao Vòng 3 của P4.
+Lớp L2-L3 · [Phân công P1–P4](../../TEAM.md) · Tổng hợp T1–T8 dựa trên mốc T6 `c5312d8`.
 
 ## T1 · Công sửa pre-label
 
@@ -92,16 +92,24 @@ Hai ví dụ P4 ở `lo5` dùng được cho phiếu lỗi T5. Car `s01f40/p5` (
 
 Đối chiếu Day 24: báo cáo Gold ghi 10 E2 ở lượt K1 của L1 và 32 E6 ở lượt K2 của L4. Day 25 có cùng hai dạng lỗi trong quan sát, lần lượt là `lo6` có ba Car lơ lửng và `lo5` có Cyclist ma. Số Day 24 lấy từ kiểm chéo annotation, số Day 25 ở đây lấy từ mẫu có chủ đích, nên dùng để đối chiếu kiểu lỗi.
 
-## T6 · Bàn giao bộ nhãn cho QC
+## T6 · Kết quả QC và quyết định
 
-[Danh sách 60 box QC](../../ket-qua/qc.csv) đã rút bằng seed `XYZ`, theo thứ tự `lo1`–`lo6` là **10, 11, 8, 10, 11, 10**. Nguồn là `lo4_fixed.json`, `lo6_fixed.json` và pre-label gốc của `lo1`, `lo2`, `lo3`, `lo5`. Cột `reviewer`, `code`, `level` và `note` chỉ điền sau khi chấm thực tế. Dùng task CVAT khớp `lot_sha256` của mẫu.
+[Danh sách QC](../../ket-qua/qc.csv) có **60/60 kết quả hợp lệ** và dùng seed `XYZ`. Tệp được kiểm lại với dấu vân tay nhãn của từng lô. Kết quả gồm **41 OK, 18 E6 nặng và 1 E2 nặng**. Nhật ký audit ghi **17/40 lượt**, còn 23 lượt. QC có ngân sách riêng theo quy định bài lab.
 
-Trên máy P1, dùng task 45/job 49 cho `lo1` và task 46/job 50 cho `lo2`. P4 chia mẫu theo máy giữ đúng phiên bản, gồm bản sửa `lo4` tại task 39/job 40. Với `lo5`, task gốc 60/job 64 trên máy P3 và mirror 38/job 39 trên máy P4 dùng cùng dữ liệu theo xác nhận của P4. Với `lo6`, job 37 là bản gốc, QC cần task hiển thị `lo6_fixed.json`.
+| Lô | Tệp dùng cho QC | Mẫu | OK | E6 nặng | E2 nặng | Phán quyết |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| `lo1` | pre-label gốc | 10 | 2 | 7 | 1 | **Hold** |
+| `lo2` | pre-label gốc | 11 | 6 | 5 | 0 | Release |
+| `lo3` | pre-label gốc | 8 | 7 | 1 | 0 | Release |
+| `lo4` | `lo4_fixed.json` | 10 | 9 | 1 | 0 | Release |
+| `lo5` | pre-label gốc | 11 | 7 | 4 | 0 | Release |
+| `lo6` | `lo6_fixed.json` | 10 | 10 | 0 | 0 | Release |
+| **Tổng** | | **60** | **41** | **18** | **1** | **5 Release, 1 Hold** |
 
-Nhật ký hợp nhất ở commit `98c76f9` ghi 17/40 lượt soi T4. `TK-1`, `TK-2`, `TK-3` có trong commit này; phiếu `lo6` của P4 đã lên với mã `TK-4` ở `bad6436`.
+`lo1` giữ **Hold** vì tín hiệu `L-XY` trên Cyclist chưa có kiểm trực quan xác nhận hoặc bác bỏ. Giả thuyết nguyên nhân gốc trong `diagnosis.json` là `model`. Nhóm giữ bản gốc vì thử dịch XY làm phát cờ `L-Z`. `lo2` và `lo5` lần lượt có 5/11 và 4/11 E6 trong mẫu. Nhóm giữ **Release** theo tiêu chí cấp lô vì chưa có bằng chứng về một lỗi biến đổi đồng nhất trong từng lô. Lỗi box ma xuất hiện ở nhiều lô và được ghi trong báo cáo lỗi model. `lo3` giữ Release sau khi soi camera bác bỏ tín hiệu yaw. Hai lô `lo4` và `lo6` đạt mục tiêu sửa cấp lô và dùng bản đã sửa. [Quyết định T6](../../ket-qua/decision.md) · [Chẩn đoán](../../ket-qua/diagnosis.json) · [Báo cáo lỗi model](../../ket-qua/model_defect_report.md)
 
-## T7–T8 · Chờ dữ liệu thực hiện
+## T7–T8 · Kết luận và điểm bỏ sót
 
-Điền phép sửa giữ lại, QC và quyết định của từng lô khi có nhật ký T4 và mẫu QC trên đúng phiên bản cuối. P1 cùng P4 tổng hợp quyết định. Sau phản biện, ghi bằng chứng cho quyết định giữ hoặc đổi và điều nhóm bỏ sót.
+Sau phản biện, hồ sơ nhóm giữ sáu phán quyết của T6. Điểm nhóm bỏ sót là **kiểm Top và Side có chủ đích cho Cyclist `lo1` trước khi khóa**, để tách lệch hình học của box khỏi sai lệch do tầm nhìn LiDAR và cách script lấy ground. Đây là giới hạn vẫn còn trong phán quyết Hold. Với cờ `L-YAW`, hướng của Car gần nhất chỉ giúp chọn mẫu soi. Ba box `lo3` khi xem camera đều là E4 hoặc E6, nên không có cơ sở xoay cả lô.
 
-[Báo cáo cá nhân P1 và exit ticket](2A202603278_NguyenVanNhat.md).
+Khi kiểm lại một phép sửa, nhóm dùng cùng tập so sánh, đọc thêm chỉ số có thể xấu đi và soi mẫu khác. Ví dụ, scale giữ đáy ở `lo4` cải thiện tỷ lệ Car đạt Bảng 4.3 từ 0% lên 61%, nhưng làm thay đổi tập điểm trong box và kích hoạt cờ `L-XY`. Hai Car kiểm lại cho thấy box vẫn khớp. [Slide phản biện](../../ket-qua/present.pdf) · [Báo cáo cá nhân P1](2A202603278_NguyenVanNhat.md)
