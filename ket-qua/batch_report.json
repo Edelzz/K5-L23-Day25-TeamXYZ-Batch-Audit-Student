@@ -1,0 +1,271 @@
+[
+  {
+    "lot": "lo1",
+    "flag": true,
+    "type": "L-XY",
+    "evidence": {
+      "n_boxes": 219,
+      "rate_E2": 0.411,
+      "rate_E3": 0.009,
+      "rate_E6": 0.082,
+      "Car_dxdy_centroid": [
+        0.158,
+        -0.053
+      ],
+      "Car_peer_dxdy": [
+        0.124,
+        0.074
+      ],
+      "Car_n_xy": 103,
+      "Cyclist_dxdy_centroid": [
+        0.173,
+        -0.217
+      ],
+      "Cyclist_peer_dxdy": [
+        0.002,
+        -0.015
+      ],
+      "Cyclist_n_xy": 58,
+      "Cyclist_flag": true,
+      "Cyclist_suggest_dxdy": [
+        -0.17,
+        0.2
+      ]
+    },
+    "rule": "batch_rule_xy"
+  },
+  {
+    "lot": "lo2",
+    "flag": true,
+    "type": "L-XY",
+    "evidence": {
+      "n_boxes": 114,
+      "rate_E2": 0.132,
+      "rate_E3": 0.088,
+      "rate_E6": 0.009,
+      "Car_dxdy_centroid": [
+        0.461,
+        0.074
+      ],
+      "Car_peer_dxdy": [
+        0.124,
+        0.022
+      ],
+      "Car_n_xy": 53,
+      "Car_flag": true,
+      "Car_suggest_dxdy": [
+        -0.34,
+        -0.05
+      ],
+      "Cyclist_dxdy_centroid": [
+        0.085,
+        -0.009
+      ],
+      "Cyclist_peer_dxdy": [
+        0.002,
+        -0.021
+      ],
+      "Cyclist_n_xy": 25
+    },
+    "rule": "batch_rule_xy"
+  },
+  {
+    "lot": "lo3",
+    "flag": true,
+    "type": "L-YAW",
+    "evidence": {
+      "n_boxes": 183,
+      "rate_E2": 0.257,
+      "rate_E3": 0.011,
+      "rate_E6": 0.022,
+      "Cyclist_yaw_rev": 0.41,
+      "Cyclist_n_pairs": 17,
+      "peer_median": 0.2
+    },
+    "rule": "batch_rule_yaw"
+  },
+  {
+    "lot": "lo4",
+    "flag": true,
+    "type": "L-SIZE",
+    "evidence": {
+      "n_boxes": 170,
+      "rate_E2": 0.306,
+      "rate_E3": 0.288,
+      "rate_E6": 0.053,
+      "Car_lwh": [
+        3.54,
+        1.486,
+        1.274
+      ],
+      "Car_in_table": 0.0,
+      "Car_peer_in_table": 0.57,
+      "Car_peer_ratio_lwh": [
+        1.141,
+        1.169,
+        1.174
+      ],
+      "Car_flag": true,
+      "Car_suggest_scale_lwh": [
+        1.141,
+        1.169,
+        1.174
+      ],
+      "Car_suggest_scale": 1.17,
+      "Cyclist_lwh": [
+        1.901,
+        0.684,
+        1.769
+      ],
+      "Cyclist_in_table": 0.97,
+      "Cyclist_peer_in_table": 0.94,
+      "Cyclist_peer_ratio_lwh": [
+        0.993,
+        1.02,
+        0.989
+      ]
+    },
+    "rule": "batch_rule_size"
+  },
+  {
+    "lot": "lo5",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "n_boxes": 182,
+      "rate_E2": 0.335,
+      "rate_E3": 0.016,
+      "rate_E6": 0.055,
+      "rules": {
+        "batch_rule_base": {
+          "median_base_car": -1.62,
+          "n_car": 123,
+          "ref_car": -1.74,
+          "median_base_cyclist": -1.583,
+          "n_cyclist": 49,
+          "ref_cyclist": -1.56,
+          "median_base_pedestrian": -1.333,
+          "n_pedestrian": 10,
+          "ref_pedestrian": -1.46
+        },
+        "batch_rule_ground": {
+          "median_base_car": -1.62,
+          "n_car": 123,
+          "ref_car": -1.74,
+          "median_base_cyclist": -1.583,
+          "n_cyclist": 49,
+          "ref_cyclist": -1.56,
+          "median_base_pedestrian": -1.333,
+          "n_pedestrian": 10,
+          "ref_pedestrian": -1.46,
+          "Car_base_minus_ground": 0.143,
+          "Car_peer_median": 0.079,
+          "Car_n_ground": 114,
+          "Cyclist_base_minus_ground": 0.026,
+          "Cyclist_peer_median": 0.209,
+          "Cyclist_n_ground": 49,
+          "Pedestrian_base_minus_ground": 0.494,
+          "Pedestrian_peer_median": 0.125,
+          "Pedestrian_n_ground": 10
+        },
+        "batch_rule_size": {
+          "Car_lwh": [
+            4.116,
+            1.741,
+            1.504
+          ],
+          "Car_in_table": 0.69,
+          "Car_peer_in_table": 0.53,
+          "Car_peer_ratio_lwh": [
+            0.976,
+            0.993,
+            0.994
+          ],
+          "Cyclist_lwh": [
+            1.886,
+            0.698,
+            1.761
+          ],
+          "Cyclist_in_table": 0.94,
+          "Cyclist_peer_in_table": 0.97,
+          "Cyclist_peer_ratio_lwh": [
+            1.002,
+            0.996,
+            0.993
+          ]
+        },
+        "batch_rule_xy": {
+          "Car_dxdy_centroid": [
+            0.013,
+            -0.004
+          ],
+          "Car_peer_dxdy": [
+            0.158,
+            0.074
+          ],
+          "Car_n_xy": 99,
+          "Cyclist_dxdy_centroid": [
+            -0.002,
+            -0.021
+          ],
+          "Cyclist_peer_dxdy": [
+            0.005,
+            -0.015
+          ],
+          "Cyclist_n_xy": 47
+        },
+        "batch_rule_yaw": {
+          "Cyclist_yaw_rev": 0.13,
+          "Cyclist_n_pairs": 23,
+          "peer_median": 0.26
+        }
+      }
+    }
+  },
+  {
+    "lot": "lo6",
+    "flag": true,
+    "type": "L-Z",
+    "evidence": {
+      "n_boxes": 192,
+      "rate_E2": 0.703,
+      "rate_E6": 0.042,
+      "median_base_car": -1.23,
+      "n_car": 128,
+      "ref_car": -1.74,
+      "median_base_cyclist": -0.89,
+      "n_cyclist": 59,
+      "ref_cyclist": -1.56,
+      "median_base_pedestrian": -0.852,
+      "n_pedestrian": 5,
+      "ref_pedestrian": -1.46,
+      "Car_base_minus_ground": 0.518,
+      "Car_peer_median": 0.079,
+      "Car_n_ground": 117,
+      "Car_flag": true,
+      "Cyclist_base_minus_ground": 0.555,
+      "Cyclist_peer_median": 0.116,
+      "Cyclist_n_ground": 56,
+      "Cyclist_flag": true,
+      "Pedestrian_base_minus_ground": 0.873,
+      "Pedestrian_peer_median": 0.125,
+      "Pedestrian_n_ground": 5,
+      "suggest_dz": -0.44
+    },
+    "rule": "batch_rule_ground"
+  },
+  {
+    "lot": "lo6",
+    "flag": true,
+    "type": "L-YAW",
+    "evidence": {
+      "n_boxes": 192,
+      "rate_E2": 0.703,
+      "rate_E6": 0.042,
+      "Cyclist_yaw_rev": 0.37,
+      "Cyclist_n_pairs": 27,
+      "peer_median": 0.2
+    },
+    "rule": "batch_rule_yaw"
+  }
+]
