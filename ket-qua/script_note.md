@@ -58,7 +58,7 @@ Lệnh: `python src/batch_checks.py data --fixed ket-qua --out ket-qua/batch_rep
 | lo1 | L-XY Cyclist | L-XY Cyclist | chưa sửa, chờ kết quả soi của P1 |
 | lo2 | – | – | |
 | lo3 | L-YAW (dấu hiệu) | L-YAW (dấu hiệu) | **cảnh báo nhầm**: P3 soi camera 3/3 Cyclist bị cờ là E4/E6 (xe đạp không người, cây), không phải xe đạp quay ngược → L-NONE |
-| lo4 | L-SIZE Car | L-XY Car (lệch 0,22 m) | L-SIZE hết: Car 3,54×1,49×1,27 → 4,14×1,74×1,49 m, trong Bảng 4.3 0 % → 61 %, rate_E3 0,288 → 0,012. Cờ L-XY mới là **cảnh báo nhầm của chính phép sửa**: phóng box 1,17 lần quanh tâm làm tập điểm trong box đổi, tâm điểm dịch theo (trước sửa lo4 Car (−0,06; 0,05) m, bình thường). Phép sửa không dịch x, y nên không có lỗi tâm mới |
+| lo4 | L-SIZE Car | L-XY Car (lệch 0,22 m) | L-SIZE hết: Car 3,54×1,49×1,27 → 4,14×1,74×1,49 m, trong Bảng 4.3 0 % → 61 %, rate_E3 0,288 → 0,012. Cờ L-XY mới là **cảnh báo nhầm của chính phép sửa**: phóng box 1,17 lần quanh tâm làm tập điểm trong box đổi, tâm điểm dịch theo (trước sửa lo4 Car (−0,06; 0,05) m, bình thường). Phép sửa không dịch x, y nên không có lỗi tâm mới. P4 soi Vòng 3 trên bản sửa (s02f27 p9 pp_id 324, s04f07 p6 pp_id 156): box vừa khít đám điểm, đáy sát mặt đường, không lệch tâm |
 | lo5 | – | – | |
 | lo6 | L-Z + L-YAW (dấu hiệu) | L-YAW (dấu hiệu) | L-Z hết, rate_E2 0,703 → 0,370. Xác minh số (P2) trên 2 box khác mẫu Vòng 2: s01f56 p34 (Car, pp_id 107) đáy − mặt đất 0,53 → 0,09 m; s01f43 p7 (Cyclist, pp_id 620) 0,56 → 0,12 m, bằng mức các lô khác (Car 0,08, Cyclist 0,12). L-YAW: P4 soi 1 Cyclist là lỗi lẻ (E1/E6), không đủ bằng chứng xoay cả lô |
 
