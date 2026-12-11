@@ -155,6 +155,20 @@ def med(values):
     return round(statistics.median(values), 3) if values else None
 
 
+def sym_shift(pairs):
+    """Shift of box centres vs point centroids along one axis, with the sensor bias cancelled.
+
+    LiDAR sees only the near side of an object, so the centroid sits closer to the sensor and
+    (centre - centroid) points away from it: positive on the + side, negative on the - side.
+    A lot-wide shift has the same sign on both sides, so the mean of the two side medians keeps
+    the shift and drops the bias. Falls back to the plain median when one side has < 5 boxes."""
+    pos = [d for c, d in pairs if c > 0]
+    neg = [d for c, d in pairs if c < 0]
+    if len(pos) >= 5 and len(neg) >= 5:
+        return round((statistics.median(pos) + statistics.median(neg)) / 2, 3)
+    return med(d for _, d in pairs)
+
+
 def lot_stats(lot, ctx):
     """Per-class numbers of one lot, used by every lot rule and printed into the report."""
     out = {}
@@ -170,8 +184,8 @@ def lot_stats(lot, ctx):
                 gaps.append(base(b) - ground)
             pts = ctx.points_in(b)
             if len(pts) >= XY_MIN_PTS:
-                dxs.append(b["x"] - float(pts[:, 0].mean()))
-                dys.append(b["y"] - float(pts[:, 1].mean()))
+                dxs.append((b["x"], b["x"] - float(pts[:, 0].mean())))
+                dys.append((b["y"], b["y"] - float(pts[:, 1].mean())))
         rev = tot = 0
         if cls == "Cyclist":
             for b in group:
@@ -184,7 +198,8 @@ def lot_stats(lot, ctx):
             "h": med(b["h"] for b in group), "in_table": round(inside / len(group), 2),
             "base": med(base(b) for b in group),
             "base_minus_ground": med(gaps), "n_ground": len(gaps),
-            "dx_centroid": med(dxs), "dy_centroid": med(dys), "n_xy": len(dxs),
+            "dx_centroid": sym_shift(dxs), "dy_centroid": sym_shift(dys), "n_xy": len(dxs),
+            "dx_raw": med(d for _, d in dxs), "dy_raw": med(d for _, d in dys),
             "yaw_rev": round(rev / tot, 2) if tot else None, "n_yaw_pairs": tot,
         }
     return out
